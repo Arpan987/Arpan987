@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+I'm a UI/UX and Product Designer passionate about transforming complex problems into simple, intuitive and meaningful digital experiences. As a BCA graduate specializing in UI/UX Design from Chandigarh University, I bring together creative thinking, technical knowledge and a user-centered approach to digital product design.<br>Through my internship experiences at Turflo, Zeerostock Ventures, Future Interns and CodSoft, I have gained hands-on experience designing digital products across SportsTech, B2B marketplaces, digital commerce and mobile applications.<br>My professional experience includes:<br>• Turflo: Created 15+ high-fidelity mobile app interfaces for a SportsTech platform, covering match management, player profiles, team selection, payment workflows and performance dashboards.<br>• Zeerostock Ventures: Redesigned 10+ pages for a B2B surplus inventory marketplace, focusing on product discovery, information architecture, intuitive navigation and visual consistency.<br>• Future Interns: Developed a digital restaurant menu and ordering experience, simplifying food discovery, category browsing and dine-in/takeaway workflows.<br>• CodSoft: Created a mobile signup experience focused on intuitive onboarding, form validation and seamless user interactions.<br>My core expertise includes:<br>• UI/UX Design & Digital Product Design<br>• User Research & Design Thinking<br>• Wireframing & Interactive Prototyping<br>• Design Systems & Component Libraries<br>• Interaction Design & Information Architecture<br>• Responsive Web & Mobile App Design<br>• Visual Design & Typography<br>• Usability Testing & Accessibility<br>• User Journey & Workflow Optimization<br>Tools & Technologies: Figma, Adobe Illustrator, Sketch, Miro, HTML5, CSS3 and JavaScript.<br>I believe great design goes beyond aesthetics. It's about understanding people, solving meaningful problems and balancing user needs with business objectives. I continuously explore emerging design trends, AI-powered design workflows and new technologies to improve my creative and problem-solving abilities.<br>I'm currently open to full-time opportunities as a UI/UX Designer, Product Designer, Associate Product Designer or Visual Designer, where I can contribute my skills, collaborate with talented teams and grow as a design professional.
 
-<!--
-**Arpan987/Arpan987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/mahakurarpan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arpan-mahakur-6093ab289/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arpanmahakur@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Arpan987&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Arpan987&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Arpan987&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Arpan987&icon=0&color=4)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
