@@ -1,5 +1,19 @@
 # 💫 About Me:
-🔭I'm a UI/UX and Product Designer passionate about transforming complex problems into simple, intuitive and meaningful digital experiences. As a BCA graduate specializing in UI/UX Design from Chandigarh University, I bring together creative thinking, technical knowledge and a user-centered approach to digital product design.<br>Through my internship experiences at Turflo, Zeerostock Ventures, Future Interns and CodSoft, I have gained hands-on experience designing digital products across SportsTech, B2B marketplaces, digital commerce and mobile applications.<br>My professional experience includes:<br>• Turflo: Created 15+ high-fidelity mobile app interfaces for a SportsTech platform, covering match management, player profiles, team selection, payment workflows and performance dashboards.<br>• Zeerostock Ventures: Redesigned 10+ pages for a B2B surplus inventory marketplace, focusing on product discovery, information architecture, intuitive navigation and visual consistency.<br>• Future Interns: Developed a digital restaurant menu and ordering experience, simplifying food discovery, category browsing and dine-in/takeaway workflows.<br>• CodSoft: Created a mobile signup experience focused on intuitive onboarding, form validation and seamless user interactions. I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭I'm a UI/UX and Product Designer passionate about transforming complex problems into simple, intuitive and meaningful digital experiences. As a BCA graduate specializing in UI/UX Design from Chandigarh University, I bring together creative thinking, technical knowledge and a user-centered approach to digital product design.<br>Through my internship experiences at Turflo, Zeerostock Ventures, Future Interns and CodSoft, I have gained hands-on experience designing digital products across SportsTech, B2B marketplaces, digital commerce and mobile applications.<br>My professional experience includes:<br>• Turflo: Created 15+ high-fidelity mobile app interfaces for a SportsTech platform, covering match management, player profiles, team selection, payment workflows and performance dashboards.<br>• Zeerostock Ventures: Redesigned 10+ pages for a B2B surplus inventory marketplace, focusing on product discovery, information architecture, intuitive navigation and visual consistency.<br>• Future Interns: Developed a digital restaurant menu and ordering experience, simplifying food discovery, category browsing and dine-in/takeaway workflows.<br>• CodSoft: Created a mobile signup experience focused on intuitive onboarding, form validation and seamless user interactions.
+My core expertise includes:
+• UI/UX Design & Digital Product Design
+• User Research & Design Thinking
+• Wireframing & Interactive Prototyping
+• Design Systems & Component Libraries
+• Interaction Design & Information Architecture
+• Responsive Web & Mobile App Design
+• Visual Design & Typography
+• Usability Testing & Accessibility
+• User Journey & Workflow Optimization
+Tools & Technologies: Figma, Adobe Illustrator, Sketch, Miro, HTML5, CSS3 and JavaScript.
+I believe great design goes beyond aesthetics. It's about understanding people, solving meaningful problems and balancing user needs with business objectives. I continuously explore emerging design trends, AI-powered design workflows and new technologies to improve my creative and problem-solving abilities.
+I'm currently open to full-time opportunities as a UI/UX Designer, Product Designer, Associate Product Designer or Visual Designer, where I can contribute my skills, collaborate with talented teams and grow as a design professional.
+Designing for people. Building for impact.
 
 
 ## 🌐 Socials:
