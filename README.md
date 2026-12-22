@@ -1,35 +1,109 @@
-# 💫 About Me:
-🔭I'm a UI/UX and Product Designer passionate about transforming complex problems into simple, intuitive and meaningful digital experiences. As a BCA graduate specializing in UI/UX Design from Chandigarh University, I bring together creative thinking, technical knowledge and a user-centered approach to digital product design.<br>Through my internship experiences at Turflo, Zeerostock Ventures, Future Interns and CodSoft, I have gained hands-on experience designing digital products across SportsTech, B2B marketplaces, digital commerce and mobile applications.<br>My professional experience includes:<br>• Turflo: Created 15+ high-fidelity mobile app interfaces for a SportsTech platform, covering match management, player profiles, team selection, payment workflows and performance dashboards.<br>• Zeerostock Ventures: Redesigned 10+ pages for a B2B surplus inventory marketplace, focusing on product discovery, information architecture, intuitive navigation and visual consistency.<br>• Future Interns: Developed a digital restaurant menu and ordering experience, simplifying food discovery, category browsing and dine-in/takeaway workflows.<br>• CodSoft: Created a mobile signup experience focused on intuitive onboarding, form validation and seamless user interactions.
-My core expertise includes:
-• UI/UX Design & Digital Product Design
-• User Research & Design Thinking
-• Wireframing & Interactive Prototyping
-• Design Systems & Component Libraries
-• Interaction Design & Information Architecture
-• Responsive Web & Mobile App Design
-• Visual Design & Typography
-• Usability Testing & Accessibility
-• User Journey & Workflow Optimization
-Tools & Technologies: Figma, Adobe Illustrator, Sketch, Miro, HTML5, CSS3 and JavaScript.
-I believe great design goes beyond aesthetics. It's about understanding people, solving meaningful problems and balancing user needs with business objectives. I continuously explore emerging design trends, AI-powered design workflows and new technologies to improve my creative and problem-solving abilities.
-I'm currently open to full-time opportunities as a UI/UX Designer, Product Designer, Associate Product Designer or Visual Designer, where I can contribute my skills, collaborate with talented teams and grow as a design professional.
-Designing for people. Building for impact.
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · arpan987</sub></p>
+<h1>Arpan Mahakur</h1>
+<h2>Product-minded developer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Kolkata, West Bengal</sub></p>
+<p><a href="https://github.com/arpan987">GitHub</a> &nbsp;·&nbsp; <a href="https://arpanuiuxportfolio.framer.website/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/152423020?u=97bb11735a00c32bf3048ca2dc71252b5a4b94e2&amp;v=4" width="180" alt="Arpan Mahakur GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/mahakurarpan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arpan-mahakur-6093ab289/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahakur625@gmail.com) 
+<h2>What teams can evaluate quickly</h2>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat-square&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=flat-square&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=flat-square&logo=sketch&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Arpan987&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Arpan987&theme=gruvbox&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Arpan987&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>1 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>5 contributions · 1 active days</p></td>
+</tr>
+</table>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
----
-[![](https://komarev.com/ghpvc/?username=Arpan987&icon=2&color=13)](https://visitcount.itsvg.in)
+<h2>Proof at a glance</h2>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arpan987"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Arpan Mahakur GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&repos=arpan987%2FArpan987&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&repos=arpan987%2FArpan987&v=recruiter-projects-1&mode=dark" width="100%" alt="Arpan Mahakur selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Arpan987/Arpan987">Arpan987</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Arpan987/Arpan987">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Arpan Mahakur technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=arpan987&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F152423020%3Fu%3D97bb11735a00c32bf3048ca2dc71252b5a4b94e2%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Arpan Mahakur contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/arpan987">GitHub</a><br /><a href="https://arpanuiuxportfolio.framer.website/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Arpan Mahakur · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arpan987">GitSkins</a></sub></p>
